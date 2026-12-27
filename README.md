@@ -10,7 +10,7 @@ A ride along the whole South-link railway line of Taiwan (南迴線), 97.9 km fr
 
 ## What is real and what is not
 
-The route, tunnels, bridges, coast, rivers, stops and timetable come from open sources. The height of the rails is worked out from the ground, because no open source gives it. Stations follow photos in their main shapes only. Most houses, all trees and the livery are invented. This is a personal project, not connected with Taiwan Railway, and not a travel guide.
+The route, tunnels, bridges, coast, rivers, stops and timetable come from open sources. The height of the rails is worked out from the ground, because no open source gives it. Stations follow photos in their main shapes only. Most houses, all trees and the livery are invented. It is not connected with Taiwan Railway, and it is not a travel guide.
 
 ## Sources
 
